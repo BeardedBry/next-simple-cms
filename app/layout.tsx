@@ -43,6 +43,7 @@ export default function RootLayout({
 }: {
   children: React.ReactNode
 }) {
+  "use client";
   return (
     <html
       lang="en"
